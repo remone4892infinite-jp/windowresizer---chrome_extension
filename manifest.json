@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Window Size Resizer",
+  "version": "1.0.0",
+  "description": "ツールバーからブラウザーウィンドウの幅と高さを変更します。",
+  "permissions": ["windows"],
+  "action": {
+    "default_title": "ウィンドウサイズを変更",
+    "default_popup": "popup.html"
+  }
+}

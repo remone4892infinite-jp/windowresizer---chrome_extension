@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ウィンドウサイズ</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="panel">
+    <div class="dimension-row" aria-label="ウィンドウサイズ（幅×高さ、ピクセル）">
+      <input id="width" type="number" min="200" max="10000" step="1" placeholder="幅" aria-label="幅（ピクセル）">
+      <span class="separator" aria-hidden="true">×</span>
+      <input id="height" type="number" min="200" max="10000" step="1" placeholder="高さ" aria-label="高さ（ピクセル）">
+    </div>
+    <button id="apply" type="button">apply</button>
+    <p id="message" role="status" aria-live="polite"></p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
